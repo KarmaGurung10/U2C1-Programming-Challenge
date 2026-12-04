@@ -3,7 +3,7 @@ public class Solution {
      public static void main(String[] args){
         Solution test = new Solution();
         System.out.println(test.halvingSteps(30)); 
-        System.out.println(test.factorial(5));
+        System.out.println(test.factorial(120));
          
      }
 
@@ -41,7 +41,8 @@ public class Solution {
         
         while(num >= 0){
             num -= 1;
-             total *= num - 1;
+             total *= num - 1; 
+             total goes to 0 at end fix this
             
         }
         return (double) total;

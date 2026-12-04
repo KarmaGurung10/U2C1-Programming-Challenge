@@ -1,8 +1,8 @@
 -------------------------------------------------------------------------------
 Test set: SolutionTest
 -------------------------------------------------------------------------------
-Tests run: 8, Failures: 5, Errors: 0, Skipped: 0, Time elapsed: 0.311 s <<< FAILURE! -- in SolutionTest
-SolutionTest.testEveryOtherChar -- Time elapsed: 0.139 s <<< FAILURE!
+Tests run: 8, Failures: 5, Errors: 0, Skipped: 0, Time elapsed: 0.182 s <<< FAILURE! -- in SolutionTest
+SolutionTest.testEveryOtherChar -- Time elapsed: 0.070 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <Cmue> but was: <>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -81,7 +81,7 @@ org.opentest4j.AssertionFailedError: expected: <Cmue> but was: <>
 	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
 	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
 
-SolutionTest.testFactorialFive -- Time elapsed: 0.004 s <<< FAILURE!
+SolutionTest.testFactorialFive -- Time elapsed: 0.006 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <120.0> but was: <0.0>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -160,7 +160,7 @@ org.opentest4j.AssertionFailedError: expected: <120.0> but was: <0.0>
 	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
 	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
 
-SolutionTest.testEveryOtherCharSkipsSpaces -- Time elapsed: 0.002 s <<< FAILURE!
+SolutionTest.testEveryOtherCharSkipsSpaces -- Time elapsed: 0.004 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <ad> but was: <>
 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
@@ -239,7 +239,7 @@ org.opentest4j.AssertionFailedError: expected: <ad> but was: <>
 	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
 	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
 
-SolutionTest.testRightTriangleThreeRows -- Time elapsed: 0.003 s <<< FAILURE!
+SolutionTest.testRightTriangleThreeRows -- Time elapsed: 0.005 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 expected: <*
 **
@@ -322,7 +322,7 @@ expected: <*
 	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
 	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
 
-SolutionTest.testRightTriangleOneRow -- Time elapsed: 0.015 s <<< FAILURE!
+SolutionTest.testRightTriangleOneRow -- Time elapsed: 0.001 s <<< FAILURE!
 org.opentest4j.AssertionFailedError: 
 expected: <*
 > but was: <>
