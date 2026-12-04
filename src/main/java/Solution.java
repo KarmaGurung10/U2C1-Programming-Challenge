@@ -1,24 +1,50 @@
 public class Solution {
-    /**
-     * DO NOT MODIFY THE METHOD NAME OR THE PARAMETERS
-     * PLEASE REFER TO THE PROBLEMS.MD FILE FOR QUESTION DETAILS
-     **/
+   
+     public static void main(String[] args){
+        Solution test = new Solution();
+        System.out.println(test.halvingSteps(30)); 
+        System.out.println(test.factorial(5));
+         
+     }
 
     public Solution() {}
 
     public String everyOtherChar(String str) {
-        //implement code here
-        return "";
+       
+            return "";
+        
     }
 
     public int halvingSteps(int num) {
-        //implement code here
-        return 0;
+        int count = 0;
+        System.out.println(count);
+
+        while (num > 1){
+                if (num <= 1) {
+                    count++;
+                    return 0;
+                }
+                if (num > 1) {
+                count++;
+                num = num / 2;
+            }
+        }
+        return count;
+        
     }
 
     public double factorial(int num) {
-        //implement code here
-        return 0;
+        double total = num;
+        if (num == 0){
+            return (double) 1;
+        }
+        
+        while(num >= 0){
+            num -= 1;
+             total *= num - 1;
+            
+        }
+        return (double) total;
     }
 
     public String rightTriangle(int rows, String symbol) {
